@@ -4,13 +4,17 @@
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB) ![DuckDB](https://img.shields.io/badge/DuckDB-SQL-17364d) ![Plotly](https://img.shields.io/badge/Plotly-interactive-008473) ![License](https://img.shields.io/badge/code-MIT-515967)
 
+## About
+
+How much of India’s rising electricity demand did renewables meet, and how much came from coal? This interactive report tracks generation by fuel from 2010 through 2025 and compares India’s renewable share, electricity demand per person and carbon intensity with China, the United States, the EU-27 and the world.
+
+The 2026 edition uses Python and DuckDB SQL to process Our World in Data records, check generation totals against Ember and build four interactive Plotly charts. Annual figures cannot establish which plants met peak demand or how reliably the grid served individual regions.
+
 **In 2025, solar and wind output grew by 75.36 TWh, more than the 45.08 TWh increase in total generation.** Coal output fell by 43.75 TWh that year, yet it still supplied 70.82% of electricity.
 
 ![Executive summary and generation mix, 2010–2025](docs/overview.png)
 
 [Download offline report from the latest successful build](https://github.com/anshu9507/india-power-grid-renewable-energy-analysis/actions/workflows/pages.yml) · [Report HTML](report/index.html) · [DuckDB SQL](sql/) · [Data manifest](data/raw/data_manifest.json) · [Quality audit](outputs/tables/data_quality_audit.csv)
-
-This 2026 edition examines whether renewable output kept pace with India's growth in electricity demand and how its generation intensity compares with four benchmarks. The last annual observation is 2025. Annual balances cannot measure peak adequacy, curtailment or hourly reliability.
 
 ## Findings from the verified snapshot
 
