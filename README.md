@@ -1,5 +1,7 @@
 # India Power Grid & Renewable Energy Transition Report (2010–2026)
 
+**[Open the live interactive report](https://anshu9507.github.io/india-power-grid-renewable-energy-analysis/)** · [Offline HTML](https://anshu9507.github.io/india-power-grid-renewable-energy-analysis/offline.html)
+
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB) ![DuckDB](https://img.shields.io/badge/DuckDB-SQL-17364d) ![Plotly](https://img.shields.io/badge/Plotly-interactive-008473) ![License](https://img.shields.io/badge/code-MIT-515967)
 
 **In 2025, solar and wind output grew by 75.36 TWh, more than the 45.08 TWh increase in total generation.** Coal output fell by 43.75 TWh that year, yet it still supplied 70.82% of electricity.
