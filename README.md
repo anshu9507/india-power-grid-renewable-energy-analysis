@@ -6,7 +6,7 @@
 
 ![Executive summary and generation mix, 2010–2025](docs/overview.png)
 
-[Report HTML](report/index.html) · [DuckDB SQL](sql/) · [Data manifest](data/raw/data_manifest.json) · [Quality audit](outputs/tables/data_quality_audit.csv)
+[Download offline report from the latest successful build](https://github.com/anshu9507/india-power-grid-renewable-energy-analysis/actions/workflows/pages.yml) · [Report HTML](report/index.html) · [DuckDB SQL](sql/) · [Data manifest](data/raw/data_manifest.json) · [Quality audit](outputs/tables/data_quality_audit.csv)
 
 This 2026 edition examines whether renewable output kept pace with India's growth in electricity demand and how its generation intensity compares with four benchmarks. The last annual observation is 2025. Annual balances cannot measure peak adequacy, curtailment or hourly reliability.
 
@@ -63,7 +63,9 @@ Nonempty cached inputs are parsed and checked against recorded SHA-256 digests. 
 
 The [validation workflow](.github/workflows/validate.yml) downloads data, runs the test suite and compares checksums across a cached rerun. Tests check that Ember’s EU aggregate matches its 27 member countries, source shares agree within rounding, duplicate keys fail and unknown generation stays distinct from zero. The warehouse maps Ember’s EU label to OWID’s European Union (27).
 
-Select **GitHub Actions** under **Settings → Pages**. The [publication workflow](.github/workflows/pages.yml) rebuilds the reviewed report from the committed CSVs and checks for differences before deployment. It publishes only the report folder. The separate validation job tests live sources so later revisions cannot silently change the published figures.
+To download the interactive report, open the latest successful **Publish report** run while signed in, select **india-power-offline** under **Artifacts**, unzip and open `offline.html`.
+
+To enable web hosting, select **GitHub Actions** under **Settings → Pages** and run **Publish report** again. The [publication workflow](.github/workflows/pages.yml) rebuilds the reviewed report from the committed CSVs and checks for differences before deployment. It publishes only the report folder. The separate validation job tests live sources so later revisions cannot silently change the published figures.
 
 ## License and credit
 
