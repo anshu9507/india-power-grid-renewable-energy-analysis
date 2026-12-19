@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f7;color:#112f46;font:16px/1.58 "Segoe UI",Arial,sans-serif}
+.wrap{width:min(1160px,92%);margin:auto}
+header{background:radial-gradient(ellipse at 102% 0%,#146665,transparent 55%),#0e293f;color:white;padding:52px 0 90px;border-top:5px solid #27b99b}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{letter-spacing:-.035em;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,58px);max-width:980px;margin:22px 0}
+h2{font-size:clamp(25px,2.5vw,34px);margin:14px 0 20px}
+h3{font-size:18px;margin:26px 0 6px}
+header p{max-width:870px;color:#def0f2;font-size:18px}
+small,caption{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:#007568}
+header small{color:#78e5cd}
+.tag{color:#bdd9e0;font-size:14px}
+.cards,section,aside,.scroll{background:white;border:1px solid #dde7eb;border-radius:16px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 9px 26px #112e4310;margin:-54px 0 32px;padding:26px 0}
+.cards div{padding:0 8%;border-left:1px solid #dfebeb}
+.cards b{display:block;font-size:clamp(24px,3vw,38px);letter-spacing:-.04em}
+.cards span{font-size:14px;color:#556b79}
+section,aside,details{margin:22px 0;padding:clamp(16px,3vw,38px)}
+section{display:grid;grid-template-columns:34% minmax(0,1fr);gap:4%;align-items:center}
+figure,article{min-width:0}
+p{margin:10px 0 16px;color:#395466}
+strong{color:#0c3047}
+.scroll{overflow:auto;margin-bottom:28px}
+table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+caption{text-align:left;padding:18px}
+th,td{padding:12px 18px;border-bottom:1px solid #e6eef0}
+th:first-child{text-align:left}
+thead{background:#edf4f6;font-size:14px}
+tr.india{background:#dcf5ed;color:#006457;font-weight:700}
+summary{cursor:pointer;font-weight:700;font-size:21px}
+a{color:#007164;overflow-wrap:anywhere}
+@media(max-width:900px){
+section{display:block}
+.cards{grid-template-columns:1fr 1fr;row-gap:20px}
+figure{margin-top:28px}
+.cards small{letter-spacing:0;font-size:11px}
+.cards span{font-size:12px}
+}
+@media(max-width:480px){
+.wrap{width:95%}
+header .wrap{width:90%}
+figure{margin-inline:-9px}
+.cards div{padding:0 6%}
+}
+@media print{section,.cards,aside{break-inside:avoid}header{print-color-adjust:exact}}

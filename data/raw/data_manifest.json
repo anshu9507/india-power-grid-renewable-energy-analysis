@@ -1,0 +1,25 @@
+{
+  "owid_energy_data.csv": {
+    "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+    "http_status": 200,
+    "downloaded_at": "2026-12-19T16:35:02.401039+00:00",
+    "rows": 23377,
+    "columns": 130,
+    "bytes": 9229369,
+    "attempted_at": "2026-12-19T16:35:02.064168+00:00",
+    "sha256": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76"
+  },
+  "ember_yearly_electricity.csv": {
+    "url": "https://storage.googleapis.com/emb-prod-bkt-publicdata/public-downloads/yearly_full_release_long_format.csv",
+    "http_status": 200,
+    "downloaded_at": "2026-12-19T16:35:33.204265+00:00",
+    "rows": 104169,
+    "columns": 24,
+    "bytes": 16149413,
+    "attempted_at": "2026-12-19T16:35:32.980936+00:00",
+    "notice_http_status": 200,
+    "notice_bytes": 320,
+    "data_url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+    "sha256": "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81"
+  }
+}
